@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/light_gray_bg"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:id="@+id/headerPayment"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:gravity="center_vertical"
+        android:padding="15dp"
+        android:elevation="4dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:src="@drawable/ic_launcher_foreground"
+            app:tint="@color/black"
+            android:background="?attr/selectableItemBackground"
+            android:clickable="true"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Checkout Pembayaran"
+            android:textColor="@color/black"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:gravity="center"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/headerPayment"
+        android:layout_above="@id/footerPay"
+        android:padding="20dp"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ringkasan Pesanan"
+                android:textStyle="bold"
+                android:layout_marginBottom="10dp"/>
+
+            <LinearLayout
+                android:id="@+id/containerOrderItems"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_rounded_top"
+                android:backgroundTint="@color/white"
+                android:padding="10dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Metode Pembayaran"
+                android:textStyle="bold"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioGroup
+            android:id="@+id/rgPaymentMethods"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="E-Wallet"
+                android:textSize="12sp"
+                android:textColor="@color/gray_hint"
+                android:layout_marginBottom="5dp"/>
+
+            <RadioButton
+                android:id="@+id/rbDana"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_payment_selector"
+                android:buttonTint="@color/matcha_green_bg"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"  android:drawableStart="@drawable/ic_dana_scaled" android:drawablePadding="15dp"
+                android:text="DANA"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioButton
+                android:id="@+id/rbGopay"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_payment_selector"
+                android:buttonTint="@color/matcha_green_bg"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"
+                android:drawableStart="@drawable/ic_gopay_scaled" android:drawablePadding="15dp"
+                android:text="GoPay"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioButton
+                android:id="@+id/rbOvo"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_payment_selector"
+                android:buttonTint="@color/matcha_green_bg"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"
+                android:drawableStart="@drawable/ic_ovo_scaled" android:drawablePadding="15dp"
+                android:text="OVO"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="20dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Transfer Bank"
+                android:textSize="12sp"
+                android:textColor="@color/gray_hint"
+                android:layout_marginBottom="5dp"/>
+
+            <RadioButton
+                android:id="@+id/rbBCA"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_payment_selector"
+                android:buttonTint="@color/matcha_green_bg"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"
+                android:drawableStart="@drawable/ic_bca_scaled" android:drawablePadding="15dp"
+                android:text="Bank BCA"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioButton
+                android:id="@+id/rbMandiri"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_payment_selector"
+                android:buttonTint="@color/matcha_green_bg"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"
+                android:drawableStart="@drawable/ic_mandiri_scaled" android:drawablePadding="15dp"
+                android:text="Bank Mandiri"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp"/>
+
+            <RadioButton
+                android:id="@+id/rbBRI"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:background="@drawable/bg_payment_selector"
+                android:buttonTint="@color/matcha_green_bg"
+                android:paddingStart="10dp"
+                android:paddingEnd="20dp"
+                android:drawableStart="@drawable/ic_bri_scaled" android:drawablePadding="15dp"
+                android:text="Bank BRI"
+                android:textStyle="bold"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="10dp"/>
+
+                <RadioButton
+                    android:id="@+id/rbBNI"
+                    android:layout_width="match_parent"
+                    android:layout_height="60dp"
+                    android:background="@drawable/bg_payment_selector"
+                    android:buttonTint="@color/matcha_green_bg"
+                    android:paddingStart="10dp"
+                    android:paddingEnd="20dp"
+                    android:drawableStart="@drawable/ic_bni_scaled" android:drawablePadding="15dp"
+                    android:text="Bank BNI"
+                    android:textStyle="bold"
+                    android:gravity="center_vertical"
+                    android:layout_marginBottom="10dp"/>
+
+
+            </RadioGroup>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/footerPay"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:padding="20dp"
+        android:elevation="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Total Pembayaran"
+                android:textColor="@color/gray_hint"/>
+
+            <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1"/>
+
+            <TextView
+                android:id="@+id/tvTotalPay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rp 0"
+                android:textStyle="bold"
+                android:textColor="@color/matcha_green_bg"
+                android:textSize="18sp"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnConfirmPay"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Bayar Sekarang"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:backgroundTint="@color/matcha_green_bg"/>
+    </LinearLayout>
+
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="teal_700">#018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_gray_bg">#E6E6E6</color>
+    <color name="dark_gray_icon">#333333</color>
+
+    <color name="matcha_green_bg">#7FA948</color> <color name="matcha_dark_text">#1A3C28</color> <color name="cream_button">#FFF5F5</color>    <color name="gray_hint">#808080</color>
+</resources>
